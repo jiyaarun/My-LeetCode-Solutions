@@ -1,5 +1,6 @@
 import java.util.Arrays;
 
+//class
 class Solution
 {
 
@@ -24,5 +25,13 @@ class Solution
         }
         return(answer);
     }
+
+    // main method to run and test
+    public static void main(String[] args)
+        {
+            int[] list = new int[]{3,2,4};
+            Solution first = new Solution(list,6);
+            System.out.println(Arrays.toString(first.twoSum()));
+        }
 }
 
