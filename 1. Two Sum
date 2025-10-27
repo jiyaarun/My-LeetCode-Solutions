@@ -1,0 +1,28 @@
+import java.util.Arrays;
+
+class Solution
+{
+
+    //method
+    public int[] twoSum(int[] nums,int target)
+    {
+        int[] answer = null;
+        for (int i=0; i<nums.length; i++)
+        {
+            int j=i+1;
+            while ((j<nums.length)  && (answer ==null))
+            {
+                if (nums[i] + nums[j] == target)
+                {
+                    answer =  new int[]{i,j};
+                }
+                else
+                {
+                    j++;
+                }
+            }
+        }
+        return(answer);
+    }
+}
+
